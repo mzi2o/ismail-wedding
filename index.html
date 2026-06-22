@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ismail Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="music-control" id="musicBtn">♪</div>
+
+  <!-- Luxury Envelope Opening -->
+  <section id="cover" class="cover envelope-cover">
+
+    <div class="paper-texture"></div>
+
+    <div class="envelope" id="envelope">
+
+      <div class="envelope-back"></div>
+      <div class="invitation-preview">
+        <p class="preview-small">Wedding Invitation</p>
+        <h1>Ismail <span>&</span> Khadija</h1>
+        <p>04 Septembre 2026</p>
+        <p>Fès, Maroc</p>
+      </div>
+
+      <div class="envelope-body"></div>
+      <div class="envelope-left"></div>
+      <div class="envelope-right"></div>
+      <div class="envelope-top"></div>
+
+      <div class="seal" id="openBtn">
+        <div class="seal-inner">
+          بسم الله الرحمن الرحيم
+        </div>
+      </div>
+
+      <p class="open-text">Appuyez pour ouvrir</p>
+      <div class="ornament-small"></div>
+
+    </div>
+
+  </section>
+
+  <!-- Main Invitation -->
+  <main id="invitation" class="hidden">
+
+    <section class="hero">
+      <div class="gold-rain"></div>
+
+      <div class="arch-frame">
+        <div class="inner-glow"></div>
+      </div>
+
+      <div class="hero-content reveal">
+
+
+        <h2>
+          Ismail
+          <span>&</span>
+          Khadija
+        </h2>
+        <p class="invite">
+          Avec la bénédiction de nos familles, nous avons l'honneur de vous inviter au mariage de
+        </p>
+
+
+        <p class="main-date">04 Septembre 2026</p>
+        <p class="main-place">Fès, Maroc</p>
+      </div>
+    </section>
+
+    <!-- Moroccan Tea Ceremony Section -->
+    <section class="section tea-ceremony" id="teaCeremony">
+      <div class="tea-container">
+        <!-- SVG Gradients for Tea Stream -->
+        <svg style="display: none;">
+          <defs>
+            <linearGradient id="streamGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#D4A574;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#B8860B;stop-opacity:0.9" />
+              <stop offset="100%" style="stop-color:#8B6914;stop-opacity:0.7" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="tea-ceremony-header">
+          <h2 class="tea-title">Bienvenue au Maroc</h2>
+          <p class="tea-subtitle">Prenez un verre d'Atay avant d'ouvrir notre histoire</p>
+        </div>
+
+        
+          <!-- LEFT SECTION: TEAPOT -->
+          <div class="atay-scene">
+            <img id="atayImage" src="1.png" alt="Moroccan tea" class="atay-img">
+
+            <div class="steam steam1"></div>
+            <div class="steam steam2"></div>
+            <div class="steam steam3"></div>
+          </div>
+
+          <button id="pourTeaBtn" class="tea-instruction">
+            Cliquez pour verser le thé
+          </button>
+
+
+          <!-- Welcome Message -->
+          <div class="tea-message" id="teaMessage">
+            <p>Bienvenue à notre célébration</p>
+          </div>
+
+         
+
+          <!-- Tray Glow -->
+          <div class="tray-glow" id="trayGlow"></div>
+        </div>
+    </section>
+
+    <section class="section zellige">
+      <div class="card reveal">
+        <div class="ornament-line"></div>
+        <h3>Save the Date</h3>
+        <p>Une soirée remplie d’amour, de lumière, de traditions marocaines et de moments inoubliables.</p>
+
+        <div class="countdown">
+          <div><b id="days">00</b><small>Days</small></div>
+          <div><b id="hours">00</b><small>Hours</small></div>
+          <div><b id="minutes">00</b><small>Min</small></div>
+          <div><b id="seconds">00</b><small>Sec</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section palace">
+      <div class="card reveal">
+        <div class="ornament-line"></div>
+        <h3>Programme</h3>
+
+        <div class="program">
+          <div>
+            <span>18:00</span>
+            <p>Accueil des invités avec thé marocain</p>
+          </div>
+          <div>
+            <span>20:00</span>
+            <p>Dîner traditionnel marocain</p>
+          </div>
+          <div>
+            <span>22:00</span>
+            <p>Entrée de la mariée avec Negafa</p>
+          </div>
+          <div>
+            <span>00:00</span>
+            <p>Gâteau, musique et célébration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section zellige">
+      <div class="card reveal">
+        <div class="ornament-line"></div>
+        <h3>Lieu</h3>
+        <p>Fès, Maroc</p>
+        <iframe style="border:0; width: 300px;"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2156.953552624665!2d-5.005603390976028!3d34.03187141869766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9f8b3db317c143%3A0xd34a0626405f2c8a!2sFes%20Marriott%20Hotel%20Jnan%20Palace!5e1!3m2!1sfr!2sma!4v1782122587748!5m2!1sfr!2sma"
+          width="600" height="450" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="btn" href="https://maps.app.goo.gl/nrfgfNAHXFX2E58R6" target="_blank">
+          Voir la carte
+        </a>
+      </div>
+    </section>
+
+    <section class="section zellige">
+      <div class="card reveal">
+        <div class="ornament-line"></div>
+        <h3>Confirmation</h3>
+
+        <form>
+          <input type="text" placeholder="Votre nom" required>
+          <input type="number" placeholder="Nombre d'invités" required>
+          <select required>
+            <option value="">Serez-vous présent ?</option>
+            <option>Oui, avec plaisir</option>
+            <option>Désolé(e), je ne peux pas venir</option>
+          </select>
+          <button type="submit">Confirmer</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-arch">
+        <p>Merci de partager notre bonheur</p>
+        <h4>Khadija & Ismail</h4>
+      </div>
+    </footer>
+
+  </main>
+
+  <audio id="weddingMusic" loop preload="auto">
+    <source src="./music.mp3" type="audio/mpeg">
+  </audio>
+<audio id="teaSound" preload="auto">
+  <source src="tea.mp3" type="audio/mpeg">
+</audio>
+  <script src="script.js"></script>
+  
+</body>
+
+</html>
